@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<title>Ferrero - Report di Sostenibilità</title>
+		<meta name="description" content="Pagina ufficiale per scaricare il Report di Sostenibilità di Ferrero. Dati, traguardi e report annuali.">
+		<!-- Link a Bootstrap -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		<!-- Link al file CSS -->
+		<link rel="stylesheet" href="style.css">
+		<!-- Link al font Google -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+	</head>
+
+	<body>
+		<!-- Creazione dell'header della pagina -->
+		<header class="hero" role="banner">
+			<!-- Immagine di sfondo dell'header -->
+			<img src="./img/sfondo.jpg" alt="chicchi di cacao su un tavolo" class="hero-img">
+			<div class="hero-overlay"></div>
+			<div class="container hero-content">
+				<h1 id="site-title">Ferrero - Report di Sostenibilità</h1>
+				<p class="hero-subtitle">
+					I progressi in sostenibilità e trasparenza.
+				</p>
+				<!-- Pulsante per scaricare l'ultimo report pubblicato -->
+				<a 
+					class="btn btn-primary d-inline-flex align-items-center gap-2"
+					href="asset/Ferrero_2024.pdf"
+					id="download-hero-btn"
+					target="_blank">
+					<img src="./img/download.png" alt="icona di download" width="30" height="30">
+					Scarica l'ultimo Report
+				</a>
+			</div>
+		</header>
+		
+		<!-- Creazione del main della pagina web -->
+		<main role="main">
+			<section class="timeline-section" aria-labelledby="timeline-title">
+				<div class="container timeline-wrap">
+						<h2 id="timeline-title">Report Annuali</h2>
+						<p class="section-desc">Seleziona un anno per visualizzare i traguardi principali.</p>
+						<div class="timeline" role="tablist" aria-label="Selezione anno del report"></div>
+					
+					<!-- Card che mostra il contenuto del report selezionato -->
+					<article class="report-card" role="region" aria-live="polite" aria-labelledby="report-title">
+						<header class="card-header">
+							<h3 id="report-title">Seleziona un anno</h3>
+							<p class="report-meta">... in attesa di selezione</p>
+						</header>
+
+						<p class="report-summary">
+							Il contenuto di questa sezione si aggiorna dinamicamente in base all'anno selezionato.
+						</p>
+						
+						<!-- Statistiche del report -->
+						<ul class="report-stats" role="list">
+							<li>
+								<span class="stat-value" id="stat-co2">0%</span>
+								<span class="stat-label">Riduzione Emissioni CO₂ (Scope 1 & 2)</span>
+							</li>
+							<li>
+								<span class="stat-value" id="stat-renew">0%</span>
+								<span class="stat-label">Energia da Fonti Rinnovabili</span>
+							</li>
+							<li>
+								<span class="stat-value" id="stat-packaging">0%</span>
+								<span class="stat-label">Packaging Riciclabile/Riutilizzabile</span>
+							</li>
+						</ul>
+						
+						<!-- Icona SVG per il download del report selezionato -->
+						<footer class="report-actions">
+							<a id="download-link" href="#" class="btn btn-secondary" target="_blank">
+								<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+								Scarica Report Completo
+							</a>
+						</footer>
+					</article>
+				</div>
+			</section>
+
+			<section class="mini-visual">
+				<h2 id="mini-title">Indicatori chiave</h2>
+				<div class="chart" role="region" aria-live="polite" aria-atomic="true" aria-labelledby="mini-title">
+					<!-- Grafico SVG generato con JavaScript -->
+					<svg id="miniChart" viewBox="0 0 310 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg> 
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer" role="contentinfo">
+			<div class="container">
+				<p>Report di Sostenibilità del Gruppo Ferrero</p>
+				<p class="footer-note">
+					Laurea in Informatica per le Aziende Digitali - A.A. 2024-2025 Università Telematica Pegaso
+					<br>
+					Sito web sviluppato per il Project Work da Antonio Mazzola
+				</p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>

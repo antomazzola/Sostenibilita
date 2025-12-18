@@ -1,0 +1,354 @@
+/* Variabili globali colori, sfondi, larghezza, effetti e font base */
+:root{
+	/*colori utilizzato nel pulsante di download e nella report card*/
+	--ferrero-red: #AD1C37;
+	--ferrero-green: #245E27;
+	/*colore utilizzato nel grafico*/
+	--ferrero-bg-red: #ED6F68;
+	--ferrero-bg-green: #3FAB45;
+	--bg-cream: #FFFDF8; 
+	--muted: #4d4d4d;
+	--card-bg: #FFFFFF;
+	--radius: 12px;
+	--gap: 1rem;
+	--max-width: 1100px;
+	--focus: 3px solid rgba(228,37,27,0.16);
+	--shadow: 0 8px 24px rgba(0,0,0,0.08);
+	font-size: 16px;
+}
+
+/* Reset semplice */
+*{box-sizing: border-box}
+
+html,body{height: 100%}
+
+body{
+	margin: 0;
+	font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: #fff;
+	color: #333;
+	line-height: 1.6;
+}
+
+.container{
+	max-width: var(--max-width);
+	margin: 0 auto;
+	padding: 0 var(--gap);
+}
+
+/* Formato dei font */
+h1{ 
+	font-size: 2.5rem; 
+	font-weight: 700; 
+	color: #fff; 
+	margin-bottom: 0.5rem;
+}
+
+h2{
+	font-size: 2rem;
+	font-weight: 700;
+	color: var(--ferrero-red);
+	margin-top: 0;
+}
+
+h3{
+	font-size: 1.5rem;
+	font-weight: 600;
+	color: #333;
+	margin-top: 0;
+}
+
+h4{
+	font-size: 1.2rem;
+	font-weight: 600;
+	color: #333;
+	margin-top: 0;
+}
+
+/* Sottotitolo delle sezioni */
+.section-desc{
+	color: var(--muted);
+	margin-bottom: 2rem;
+}
+
+/* Bottoni - btn */
+.btn{
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.75rem 1.5rem;
+	border-radius: 50px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1px solid transparent;
+	transition: all 0.2s ease-out; 
+}
+
+.btn:focus-visible{
+	outline: none;
+	box-shadow: 0 0 0 3px var(--ferrero-red), 0 0 0 6px #fff;
+}
+
+.btn-primary{
+	background: var(--ferrero-red);
+	color: #fff;
+	border-color: var(--ferrero-red);
+}
+.btn-primary:hover{
+	background: #C41F16;
+	border-color: #C41F16;
+}
+
+.btn-secondary{
+	background: var(--ferrero-green);
+	color: #fff;
+	border-color: var(--ferrero-green);
+}
+.btn-secondary:hover{
+	background: #245E27;
+	border-color: #245E27;
+}
+
+/* Header della pagina - hero */
+.hero{
+	position: relative;
+	height: 60vh; 
+	min-height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.hero-img{
+	position: absolute;
+	top: 0; 
+	left: 0; 
+	width: 100%; 
+	height: 100%;
+	object-fit: cover;
+	z-index: 1;
+}
+
+.hero-overlay{
+	position: absolute;
+	top: 0; 
+	left: 0; 
+	width: 100%; 
+	height: 100%;
+	background: rgba(0,0,0,0.4); 
+	z-index: 2;
+}
+
+.hero-content{
+	position: relative;
+	z-index: 3;
+	color: #fff;
+	text-align: center;
+}
+.hero-subtitle{
+	font-size: 1.2rem;
+	font-weight: 300;
+	margin-bottom: 2rem;
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Timeline */
+.timeline-section{
+	padding: 4rem 0;
+	background: #fcfcfc;
+}
+
+.timeline-wrap{text-align: center;}
+
+/* Stile per la timeline */
+.timeline{
+	display: flex;
+	justify-content: center;
+	gap: 0.5rem;
+	margin-bottom: 2rem;
+	flex-wrap: wrap; 
+}
+
+/* Stile dei pulsanti anno della timeline */
+.year{
+	background: #f8f8f8;
+	color: var(--muted);
+	font-weight: 600;
+	border: 1px solid #ddd;
+	border-radius: var(--radius);
+	padding: 0.5rem 1rem;
+	cursor: pointer;
+	transition: all 0.2s ease-in-out;
+}
+
+.year:hover{
+	background: #eee;
+	color: #333;
+}
+
+.year.active{
+	background: var(--ferrero-red);
+	color: #fff;
+	border-color: var(--ferrero-red);
+	transform: scale(1.05); 
+}
+
+/* Card report */
+.report-card{
+	background: var(--card-bg);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow);
+	padding: 2rem;
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	min-height: 350px;
+	max-width: 800px;
+	margin: 0 auto;
+	border-top: 5px solid var(--ferrero-red);
+}
+
+.report-summary{
+	font-size: 1.1rem;
+	margin-bottom: 2rem;
+	flex-grow: 1;
+}
+
+/* Statistiche */
+.report-stats{
+	list-style: none;
+	padding: 0;
+	display: flex;
+	gap: 1rem;
+	margin: 1.5rem 0;
+}
+
+.report-stats li{
+	background: linear-gradient(180deg,#fff,#fafafa);
+	border-radius: 10px;
+	padding:0.8rem 1rem;
+	flex:1;
+	text-align:center;
+	border: 1px solid #f0f0f0;
+	transition: transform 0.2s ease-out;
+}
+
+.report-stats li:hover{transform: translateY(-2px);}
+
+/* Colore statistica */
+.stat-value{
+	display:block; 
+	font-size:1.4rem;
+	font-weight:700;
+	color: var(--ferrero-green);
+	line-height: 1.2;
+}
+
+.stat-label{
+	display:block;
+	font-size:0.85rem;
+	color: var(--muted);
+	margin-top: 0.2rem;
+}
+
+.report-actions{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top:auto;
+}
+
+.report-actions a {transition: all 0.2s ease-out;}
+
+
+/* Grafico SVG */
+.mini-visual{ 
+	padding:4rem 0; 
+	text-align:center; 
+	background: var(--bg-cream);
+}
+
+.chart{ 
+	max-width:600px;
+	margin:0 auto; 
+	padding: 1.5rem 1rem; 
+	border: 1px solid #eee;
+	border-radius: var(--radius);
+	background: #fff;
+}
+
+.chart svg {display: block;}
+
+/* Stili SVG */
+.bar-label{
+	font-size: 14px;
+	fill: var(--muted);
+}
+ 
+.bar-value{
+	font-size: 14px;
+	fill: #000; /* #fff; */
+	font-weight: 700;
+}
+ 
+.bar-bg{fill: #f0f0f0;}
+
+.bar-fill-co2{
+	fill: var(--ferrero-bg-red);
+	transition: width 0.5s ease-out;
+}
+
+.bar-fill-renew{
+	fill: var(--ferrero-green);
+	transition: width 0.5s ease-out;
+}
+
+/* Footer della pagina */
+.site-footer{
+	background:#0f0f0f;
+	color:#aaa;
+	padding:1.5rem 0;
+	font-size:0.85rem;
+	text-align:center;
+}
+
+.site-footer a{
+	color:#fff;
+	text-decoration:none;
+}
+
+.footer-note{
+    opacity: 0.7;
+    margin-top: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+	.hero{
+		height: 50vh; 
+		min-height: 300px;
+	}
+
+	h1{font-size: 2rem;}
+	
+	h2{font-size: 1.5rem;}
+	
+	.report-stats{flex-direction: column;}
+	
+	.report-actions{
+		flex-direction: column;
+		gap: 1rem;
+	}
+  
+	.btn-secondary{width: 100%;}
+	
+	.timeline{justify-content: flex-start;}
+}
+
+@media (min-width: 1100px) {
+    :root{font-size: 17px;}
+}
